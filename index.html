@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="img/logo.png" />
+    <title>Cosmetic Clinic | Aesthetic Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero container" aria-labelledby="hero-title">
+        <div class="hero__text">
+          <p class="eyebrow" id="clinic-location">Premium Cosmetic Clinic</p>
+          <h1 id="hero-title">Natural, Refined Results</h1>
+          <p class="lede" id="clinic-tagline">
+            Personalized cosmetic treatments delivered by trusted specialists.
+          </p>
+          <div class="hero__actions">
+            <button class="btn btn-primary" id="hero-cta">
+              Book a Consultation
+            </button>
+            <button class="btn btn-ghost" id="hero-call">Call Now</button>
+          </div>
+          <div class="hero__highlights" aria-label="Clinic highlights">
+            <div class="chip">Board-certified team</div>
+            <div class="chip">Tailored treatment plans</div>
+            <div class="chip">Discreet & secure</div>
+          </div>
+        </div>
+        <div class="hero__visual" role="presentation">
+          <div class="hero__badge">
+            <span class="hero__badge-title" id="clinic-name"
+              >Cosmetic Clinic</span
+            >
+            <span class="hero__badge-sub">Trusted Aesthetics</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section
+          class="section section--light"
+          id="services"
+          aria-labelledby="services-title"
+        >
+          <div class="container">
+            <div class="section__header">
+              <div>
+                <p class="eyebrow">Treatments</p>
+                <h2 id="services-title">Signature Services</h2>
+                <p class="section__lede">
+                  Evidence-based treatments tailored to your goals.
+                </p>
+              </div>
+              <button class="btn btn-outline" id="services-cta">
+                View Packages
+              </button>
+            </div>
+            <div class="services-grid" id="services-grid" role="list">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contact" aria-labelledby="contact-title">
+          <div class="container contact">
+            <div class="contact__info">
+              <p class="eyebrow">Book Today</p>
+              <h2 id="contact-title">Request a Consultation</h2>
+              <p class="section__lede">
+                Tell us your goals and our coordinators will confirm your visit
+                within minutes.
+              </p>
+              <ul class="bullets">
+                <li>Fast responses during business hours</li>
+                <li>Private & secure booking</li>
+                <li>Tailored treatment recommendations</li>
+              </ul>
+              <div class="contact__details">
+                <div>
+                  <p class="detail-label">Phone</p>
+                  <a id="clinic-phone" href="tel:">+1 (555) 123-4567</a>
+                </div>
+                <div>
+                  <p class="detail-label">Email</p>
+                  <a id="clinic-email" href="mailto:">hello@clinic.com</a>
+                </div>
+                <div>
+                  <p class="detail-label">Address</p>
+                  <p id="clinic-address">123 Aesthetic Ave, City</p>
+                </div>
+              </div>
+              <div class="map-card">
+                <iframe
+                  id="clinic-map"
+                  title="Clinic location map"
+                  allowfullscreen
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+
+            <div class="card form-card" aria-label="Contact form">
+              <div class="form-card__header">
+                <h3>Contact Form</h3>
+                <p class="muted">
+                  Our team typically replies in under 15 minutes.
+                </p>
+              </div>
+              <form id="contact-form" novalidate>
+                <label class="form__field">
+                  <span>Name*</span>
+                  <input
+                    id="name"
+                    type="text"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="Jane Doe"
+                    required
+                  />
+                  <small class="field-error" data-for="name"></small>
+                </label>
+                <label class="form__field">
+                  <span>Phone*</span>
+                  <input
+                    id="phone"
+                    type="tel"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="+1 555 000 0000"
+                    required
+                  />
+                  <small class="field-error" data-for="phone"></small>
+                </label>
+                <label class="form__field">
+                  <span>Email*</span>
+                  <input
+                    id="email"
+                    type="email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="you@email.com"
+                    required
+                  />
+                  <small class="field-error" data-for="email"></small>
+                </label>
+                <label class="form__field">
+                  <span>Service*</span>
+                  <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                  </select>
+                  <small class="field-error" data-for="service"></small>
+                </label>
+                <label class="form__field">
+                  <span>Message*</span>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Tell us about your goals"
+                    required
+                  ></textarea>
+                  <small class="field-error" data-for="message"></small>
+                </label>
+                <div class="form-buttons">
+                  <button type="submit" class="btn-submit" id="submit-btn">
+                    <span class="btn-text">Send Message</span>
+                    <span class="btn-loading">Sending...</span>
+                    <span class="btn-spinner" aria-hidden="true"></span>
+                  </button>
+                  <button type="button" class="btn-whatsapp" id="form-whatsapp">
+                    <svg
+                      aria-hidden="true"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 32 32"
+                      fill="none"
+                    >
+                      <path
+                        fill="#fff"
+                        d="M16 3C9.37 3 4 8.16 4 14.52c0 2.3.74 4.44 2 6.2L4 29l8.52-2.7c1.7.93 3.66 1.46 5.48 1.46 6.63 0 12-5.16 12-11.52C30 8.16 24.63 3 18 3h-2Zm0 2.4c5.1 0 9.2 3.92 9.2 9.12 0 5.2-4.1 9.12-9.2 9.12-1.62 0-3.3-.44-4.7-1.24l-.86-.5-.98.32-2.82.9.92-2.76.32-.96-.58-.84c-1.02-1.44-1.56-3.14-1.56-4.94C6.04 9.32 10.94 5.4 16 5.4Zm-4.6 4.08-.64.04c-.26.04-.68.24-.82.44-.26.32-.96.94-.96 2.26 0 1.32.98 2.6 1.12 2.78.14.2 1.9 3 4.66 4.1 2.3.92 2.76.74 3.26.7.52-.04 1.6-.64 1.82-1.26.22-.62.22-1.14.16-1.26-.06-.12-.24-.2-.5-.34-.26-.12-1.6-.8-1.86-.9-.24-.1-.42-.14-.6.12-.18.26-.72.9-.9 1.08-.16.18-.34.2-.6.06-.26-.12-1.06-.4-2.02-1.28-.74-.66-1.24-1.48-1.4-1.72-.16-.26-.02-.4.1-.54.12-.12.26-.32.4-.48.14-.16.18-.26.26-.46.08-.2.04-.36-.02-.5-.06-.12-.6-1.44-.82-1.98-.22-.54-.44-.46-.64-.46Z"
+                      ></path>
+                    </svg>
+                    <span>Call Now on WhatsApp</span>
+                  </button>
+                </div>
+                <div
+                  class="form__status"
+                  id="form-status"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer" aria-label="Footer">
+        <div class="container footer__content">
+          <div>
+            <p class="eyebrow" id="footer-clinic-name">Cosmetic Clinic</p>
+            <p class="muted">Confidently revealing your best self.</p>
+          </div>
+          <div class="footer__links">
+            <a id="footer-phone" href="tel:">+1 555 123 4567</a>
+            <a id="footer-email" href="mailto:">hello@clinic.com</a>
+          </div>
+          <p class="footer__legal">
+            © <span id="footer-year"></span>
+            <span id="footer-clinic-name-inline">Cosmetic Clinic</span>. All
+            rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <a
+      class="whatsapp-btn"
+      id="whatsapp-btn"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+    >
+      <span class="whatsapp-btn__dot" aria-hidden="true"></span>
+      <span class="whatsapp-btn__text">Chat on WhatsApp</span>
+    </a>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <script src="./js/config.example.js"></script>
+    <script src="./js/config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
